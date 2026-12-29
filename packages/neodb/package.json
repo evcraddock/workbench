@@ -1,0 +1,16 @@
+{
+  "name": "@evcraddock/pi-neodb",
+  "version": "0.1.0",
+  "description": "Personal NeoDB book recommendations, reading history and movie and TV shelves.",
+  "keywords": ["pi-package", "neodb"],
+  "files": [
+    "skills/*/SKILL.md",
+    "skills/*/references/*.md",
+    "skills/*/scripts/*.py",
+    "skills/*/scripts/*.mjs",
+    "!skills/*/scripts/test_*.py"
+  ],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
